@@ -24,6 +24,30 @@
           "value": "对每个阿贝尔子群及每个等于子群阶的正整数倍的长度回答 Aliabadi 的问题 7.4;取该倍数等于子群在群中的指数,即涵盖长度等于群阶的情形。它把阿贝尔化平凡多重集能否分成乘积为一的块,与该子群同换位子群的交联系起来。\n\n若该子群与换位子群的交含有非单位元,取该元素出现一次、其余均为单位元的多重集,其阿贝尔化乘积平凡,但含该元素的任一块在子群中的乘积不是单位元。反之,若这个交平凡,则到阿贝尔化的典范映射在子群上是单射,条件即子群中的总乘积为单位元;反复使用 Erdős–Ginzburg–Ziv 定理取出大小等于子群阶、乘积为单位元的块,直至得到所需个数的块。"
         }
       },
+      "review": {
+        "boundary_cases": "$m=1$ included; $H$ trivial gives the false side on both sides.",
+        "correspondence": {
+          "conclusion": "Existence of a multiset $A$ in $H$ of size $m|H|$ with $\\prod\\pi(a)=1$ admitting no partition into $m$ blocks of size $|H|$ each of product $1$ holds iff $H\\cap[G,G]$ is nontrivial.",
+          "correspondence": "A multiset supported in H is a `Multiset ↥H`, its size is `m * Nat.card H`, the projected-product condition is `(A.map (Abelianization.of ∘ coe)).prod = 1`, and the forbidden partition is a multiset of m blocks summing to A, each of card |H| and product 1 in the commutative group ↥H (the scoped IsMulCommutative instance has the subgroup's multiplication, so block products agree with G). The right-hand side `H ⊓ commutator G ≠ ⊥` is exactly H ∩ [G,G] ≠ {1}, and the hypotheses (G finite, H abelian, m ≥ 1) match Proposition 7 with no additions or omissions.",
+          "definitions": "$\\pi:G\\to G^{ab}$ canonical; a multiset supported in $H$ has all entries in $H$; a block partition is a decomposition of $A$ (with multiplicity) into $m$ sub-multisets of size $|H|$; the product of a block is taken in the abelian group $H$ (order-independent).",
+          "hypotheses": "$G$ finite, $H$ abelian, $m\\ge1$.",
+          "reviewer": "site-review-4fx_oE-WBshBeLXnLlerc9M1yfkW-tarZZK7Z19U0u8",
+          "scope": "Original curated target direct-29e91b8c0317a92a4dff527e / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $G$ be a finite group, $H\\le G$ an abelian subgroup, $m\\ge1$, and $\\pi:G\\to G^{ab}$ the canonical map. There exists a multiset $A$ supported in $H$ of size $m|H|$ with $\\prod_{a\\in A}\\pi(a)=1$ that cannot be partitioned into $m$ blocks of size $|H|$, each with product $1$ (computed in the abelian group $H$), if and only if $H\\cap[G,G]\\ne\\{1\\}$."
+        },
+        "dependencies": "Erdős–Ginzburg–Ziv theorem for finite abelian groups (any $2h-1$ elements of $H$ contain $h$ with product 1).",
+        "domains": "$G$ finite group; $H\\le G$ abelian subgroup; $m\\in\\mathbb{N}$, $m\\ge1$; $A$ a multiset over $H$.",
+        "evidence": {
+          "audit_sha256": "6143ad28b5b8a23d0a523b2c215d71075b9bfea8c5dd49d5f387238e0bfa6748",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d5f6c9ad61b19fc0ab136ef57293a508e518522a400046e807a1f3dd301abb55"
+        },
+        "nonvacuity": "Both sides occur: $H=\\langle a\\rangle$ with $a\\in[G,G]\\setminus\\{1\\}$ in a nonabelian group (remark after the proof); $H=\\{1\\}$ or $G$ abelian for the other side.",
+        "preparer": "site-publication-8bc7d890722f556a57852075301e635f0e8e1ce7",
+        "reviewer": "site-review-4fx_oE-WBshBeLXnLlerc9M1yfkW-tarZZK7Z19U0u8",
+        "source_sha256": "e617cfe62b1cdee024e83855686367bfe26ba1cef78ad11b046fb5d21dea158e",
+        "target_digest": "f07048c5067766c7344c7b630833bcc660bd2864caab12836f37f52890e70209"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "8bc7d890722f556a57852075301e635f0e8e1ce7",
         "sha256": "e617cfe62b1cdee024e83855686367bfe26ba1cef78ad11b046fb5d21dea158e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f07048c5067766c7344c7b630833bcc660bd2864caab12836f37f52890e70209"
     }
   }
