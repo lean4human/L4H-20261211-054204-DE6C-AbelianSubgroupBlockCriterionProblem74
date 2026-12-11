@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-054204-DE6C-AbelianSubgroupBlockCriterionProblem74",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite group, $H\\le G$ an abelian subgroup, $m\\ge1$, and $\\pi:G\\to G^{ab}$ the canonical map. There exists a multiset $A$ supported in $H$ of size $m|H|$ with $\\prod_{a\\in A}\\pi(a)=1$ that cannot be partitioned into $m$ blocks of size $|H|$, each with product $1$ (computed in the abelian group $H$), if and only if $H\\cap[G,G]\\ne\\{1\\}$.",
+          "title": "Abelian-subgroup block criterion (Problem 7.4)",
+          "value": "Answers Aliabadi's Problem 7.4 for each abelian subgroup and every length that is a positive multiple of the subgroup order; taking the multiple equal to the index of the subgroup covers length equal to the group order. It relates splitting abelianization-trivial multisets into product-one blocks to how the subgroup meets the commutator subgroup.\n\nIf the intersection of the subgroup with the commutator subgroup contains an element other than the identity, the multiset with that element once and identities otherwise has trivial abelianization product, but any block containing that element has product different from the identity in the subgroup. Conversely, if this intersection is trivial, then the canonical map to the abelianization is injective on the subgroup, so the condition means the total product in the subgroup is the identity; repeated use of the Erdős–Ginzburg–Ziv theorem extracts blocks of size equal to the subgroup order with product the identity until the required number of blocks is formed."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限群,$H\\le G$ 为阿贝尔子群,$m\\ge1$,$\\pi:G\\to G^{ab}$ 为典范映射。存在以 $H$ 为支撑、大小为 $m|H|$ 且 $\\prod_{a\\in A}\\pi(a)=1$ 的多重集 $A$,使其不能分成 $m$ 个大小为 $|H|$、乘积各为 $1$(在阿贝尔群 $H$ 中计算)的块,当且仅当 $H\\cap[G,G]\\ne\\{1\\}$。",
+          "title": "阿贝尔子群的分块判据(问题 7.4)",
+          "value": "对每个阿贝尔子群及每个等于子群阶的正整数倍的长度回答 Aliabadi 的问题 7.4;取该倍数等于子群在群中的指数,即涵盖长度等于群阶的情形。它把阿贝尔化平凡多重集能否分成乘积为一的块,与该子群同换位子群的交联系起来。\n\n若该子群与换位子群的交含有非单位元,取该元素出现一次、其余均为单位元的多重集,其阿贝尔化乘积平凡,但含该元素的任一块在子群中的乘积不是单位元。反之,若这个交平凡,则到阿贝尔化的典范映射在子群上是单射,条件即子群中的总乘积为单位元;反复使用 Erdős–Ginzburg–Ziv 定理取出大小等于子群阶、乘积为单位元的块,直至得到所需个数的块。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 257–263",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang; the partition step uses the finite-abelian-group form of the Erdős–Ginzburg–Ziv theorem (1961).",
+        "revision": "8bc7d890722f556a57852075301e635f0e8e1ce7",
+        "sha256": "e617cfe62b1cdee024e83855686367bfe26ba1cef78ad11b046fb5d21dea158e"
+      },
+      "state": "preparing",
+      "target_digest": "f07048c5067766c7344c7b630833bcc660bd2864caab12836f37f52890e70209"
+    }
+  }
 }
